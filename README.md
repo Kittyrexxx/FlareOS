@@ -1,4 +1,6 @@
 # FlareOS
 FlareOS is a lightweight open source Linux based operating system in development.
 
-![Project Screenshot](repoAssets/flare_Logo.png)
+<p align="center">
+  <img src="repoAssets/Flare_Logo.png" alt="Flare Logo" width="300">
+</p>
